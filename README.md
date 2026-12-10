@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/logo.png" alt="DockStack" width="850" />
+<img src="screenshots/DockStack-Icon-Logo-black.png" alt="DockStack" width="850" />
 
 <br />
 
